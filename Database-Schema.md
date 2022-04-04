@@ -7,6 +7,9 @@
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
 | userName       | string    | not null, unique          |
+| firstName       | string    | not null        |
+| lastName       | string    | not null        |
+| userName       | string    | not null, unique          |
 | email          | string    | not null, unique          |
 | hashedPassword  | string    | not null                  |
 
