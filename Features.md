@@ -1,9 +1,9 @@
 ***
-#### `1 - Feature: Photos - Required 1st feature with Full CRUD`
-- C - User can add photos with a title
-- R - User can view the pictures and access each picture's own page
-- U - User can update the title of the picture
-- D - User can delete an image they posted
+#### `1 - Feature: Images`
+** User can add photos with a title
+** User can view the pictures and access each picture's own page
+** User can update the title of the picture
+** User can delete an image they posted
 ***
 #### `2 - Feature: Comments`
 - C - User can add comments to any photo
