@@ -1,4 +1,5 @@
-<img width="793" alt="Screen Shot 2022-04-04 at 10 55 10 AM" src="https://user-images.githubusercontent.com/86801740/161603063-7c0d4758-584e-43ff-afba-ce4aa012d820.png">
+
+<img width="617" alt="Screen Shot 2022-04-04 at 11 10 59 AM" src="https://user-images.githubusercontent.com/86801740/161605512-3cfccbd8-7256-482a-b5d7-e7c7ac259f75.png">
 
 ## `Users`
 ***
