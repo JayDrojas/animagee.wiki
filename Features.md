@@ -1,5 +1,5 @@
 ***
-## 1. Feature: images
+## 1. Feature: Images
 * Users can add images
 * Users can see images 
 * Users can delete images that belong to them
