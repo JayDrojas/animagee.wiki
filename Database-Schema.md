@@ -7,7 +7,7 @@
 | id             | integer   | not null, primary key     |
 | userName       | string    | not null, unique          |
 | email          | string    | not null, unique          |
-| hashedassword  | string    | not null                  |
+| hashedPassword  | string    | not null                  |
 
 ## `Comments`
 ***
