@@ -36,6 +36,5 @@
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null, foreign key     |
 | imageId     | integer   | not null, foreign key     |
-| favorited   | boolean   | not null                  |
 * `userId` references `Users` table
 * `imageId` references `Images` table
