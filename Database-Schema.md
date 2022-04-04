@@ -35,6 +35,6 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null, foreign key     |
-| imageId     | integer   | not null, foreign key     |
+| title     | string   | not null, foreign key     |
 * `userId` references `Users` table
 * `imageId` references `Images` table
